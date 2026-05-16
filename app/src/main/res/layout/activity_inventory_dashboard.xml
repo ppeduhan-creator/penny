@@ -1,0 +1,42 @@
+<LinearLayout
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:layout_marginEnd="8dp"
+    android:orientation="vertical">
+
+    <include
+        layout="@layout/dashboard_row"
+        android:id="@+id/row_categories"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <include
+        layout="@layout/dashboard_row"
+        android:id="@+id/row_suppliers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <include
+        layout="@layout/dashboard_row"
+        android:id="@+id/row_customers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <include
+        layout="@layout/dashboard_row"
+        android:id="@+id/row_transactions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <include
+        layout="@layout/dashboard_row"
+        android:id="@+id/row_users"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
